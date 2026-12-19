@@ -2,7 +2,10 @@ module github.com/platform-je/snyk-go-test
 
 go 1.19
 
-require github.com/gin-gonic/gin v1.6.0
+require (
+	github.com/dgrijalva/jwt-go v3.2.0+incompatible
+	github.com/gin-gonic/gin v1.6.0
+)
 
 require (
 	github.com/gin-contrib/sse v0.1.0 // indirect
