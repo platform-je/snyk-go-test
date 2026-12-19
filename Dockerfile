@@ -9,7 +9,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -o /app .
 
 # Imagen base antigua a propósito para las pruebas de Snyk Container.
-FROM alpine:3.21
+FROM gcr.io/distroless/static-debian12
 
 COPY --from=build /app /app
 
