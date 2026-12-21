@@ -13,6 +13,8 @@ FROM alpine:3.12
 
 COPY --from=build /app /app
 
+USER 65534:65534
+
 EXPOSE 8080
 
 CMD ["/app"]
